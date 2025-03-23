@@ -6,3 +6,4 @@ int main(){
     printf("The value of a is %d", a);
     return 0;
 }
+// new change
